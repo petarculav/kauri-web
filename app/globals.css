@@ -1,0 +1,77 @@
+/* Coco Biker: load from CDN (and/or add public/fonts/CocoBiker.woff for local) */
+@import url('https://fonts.cdnfonts.com/css/cocobiker');
+
+@font-face {
+  font-family: 'CocoBikeR';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src:
+    local('CocoBikeR'),
+    url('/fonts/CocoBiker.woff') format('woff');
+}
+
+/* Ensure headline font applies */
+.font-headline {
+  font-family: 'CocoBikeR', sans-serif !important;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-inter: 'Inter', system-ui, sans-serif;
+  --font-display: 'Inter', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  color: #050A07;
+  background: #FFFFFF;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050A07;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #A5BBBD;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B0641D;
+}
